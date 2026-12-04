@@ -277,7 +277,7 @@ portfolio_portal: https://www.e-code.site
   - 🏅 **103rd Place out of 1,971 Teams (Top 5%)** — *16th April AI Challenge* (Multi-Agent Fraud Detection)
   - 🧠 **Competitive Programming Ratings**:
     - **LeetCode:** [Rating: 1,466](https://leetcode.com/david-2610/)
-    - **Codeforces:** [Rating: 773](https://codeforces.com/profile/David-2610)
+    - **Codeforces:** [Rating: 773](https://codeforces.com/profile/David_Tembhare)
     - **GeeksforGeeks:** [davidtembhare](https://www.geeksforgeeks.org/user/davidtembhare/)
   - 📜 **Professional Certifications**:
     - **Machine Learning Specialization** — *DeepLearning.AI / Coursera*
